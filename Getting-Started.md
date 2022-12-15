@@ -1,0 +1,1 @@
+If you're looking to [up your landing page game](http://pearl.stylemixthemes.com/landing/), it's helpful to know what goes into a great one. We’ve compiled a list of landing pages we love so you can see these impressive designs in action and implement their tactics into your own landing pages.
